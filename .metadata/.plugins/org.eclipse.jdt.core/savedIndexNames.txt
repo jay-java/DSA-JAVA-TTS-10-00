@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\TTS DSA JAVA 10-00\.metadata\.plugins\org.eclipse.jdt.core
+666067147.index
+1195455883.index
+1865797976.index

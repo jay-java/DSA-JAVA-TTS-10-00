@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class P001_Array {
+	public static void main(String[] args) {
+		int a[] = { 1, 2, 3, 4, 5 };
+		for (int index = 0; index < a.length; index++) {
+			System.out.println(a[index]);
+		}
+		int ar[][] = { { 1, 2, 3 }, { 4, 5, 6, }, { 7, 8, 9 } };
+		for (int i = 0; i < ar.length; i++) {
+			for (int j = 0; j < ar.length; j++) {
+				System.out.print(ar[i][j] + " ");
+			}
+			System.out.println();
+		}
+		int ar1[][] = { { 1, 2, 3 }, { 4, 5 }, { 7, 8, 9, 10 } };
+		for (int i = 0; i < ar1.length; i++) {
+			for (int j = 0; j < ar1[i].length; j++) {
+				System.out.print(ar1[i][j] + " ");
+			}
+			System.out.println();
+		}
+		
+		Scanner sc = new Scanner(System.in);
+		System.out.println("enter arr size : ");
+		int row = sc.nextInt();
+		
+		System.out.println("enter arr size : ");
+		int col = sc.nextInt();
+		
+		
+	}
+}
