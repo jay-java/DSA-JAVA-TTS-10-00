@@ -1,0 +1,15 @@
+
+public class P003_BinarySearch {
+	public static void main(String[] args) {
+		
+	}
+	
+	static int binarySearchArray(int a[], int e) {
+		int start = 0;
+		int end = a.length-1;
+		
+		while(start <= end) {
+			int midEle = start + (end-start) /2;
+		}
+	}
+}

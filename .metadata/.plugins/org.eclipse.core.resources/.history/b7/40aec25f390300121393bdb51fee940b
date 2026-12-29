@@ -1,0 +1,23 @@
+
+public class P004_OrderAgnosticBinary {
+	public static void main(String[] args) {
+
+	}
+
+	static int orderAgnosticSearch(int a[], int e) {
+		int s = 0;
+		int end = a.length - 1;
+		while (start <= end) {
+			int midEle = start + (end - start) / 2;
+
+			if (e < a[midEle]) {
+				end = midEle - 1;
+			} else if (e > a[midEle]) {
+				start = midEle + 1;
+			} else {
+				return midEle;
+			}
+		}
+		return -1;
+	}
+}
